@@ -4,10 +4,10 @@ Desired=Unknown/Install/Remove/Purge/Hold
 ||/ Name                                     Version                              Architecture Description
 +++-========================================-====================================-============-================================================================================
 ii  adduser                                  3.152                                all          add and remove users and groups
-ii  apt                                      3.0.3                                arm64        commandline package manager
-ii  apt-utils                                3.0.3                                arm64        package management related utility programs
+ii  apt                                      3.0.4                                arm64        commandline package manager
+ii  apt-utils                                3.0.4                                arm64        package management related utility programs
 ii  avahi-daemon                             0.8-16                               arm64        Avahi mDNS/DNS-SD daemon
-ii  base-files                               13.8+deb13u7                         arm64        Debian base system miscellaneous files
+ii  base-files                               13.8+deb13u8                         arm64        Debian base system miscellaneous files
 ii  base-passwd                              3.6.7                                arm64        Debian base system master password and group files
 ii  bash                                     5.2.37-2+b10                         arm64        GNU Bourne Again SHell
 ii  binutils                                 2.44-3                               arm64        GNU assembler, linker and binary utilities
@@ -38,7 +38,7 @@ ii  debconf-i18n                             1.5.91                             
 ii  debian-archive-keyring                   2025.1                               all          OpenPGP archive certificates of the Debian archive
 ii  debianutils                              5.23.2                               arm64        Miscellaneous utilities specific to Debian
 ii  device-tree-compiler                     1.7.2-2+b1                           arm64        Device Tree Compiler for Flat Device Trees
-ii  dhcpcd-base                              1:10.1.0-11+deb13u4                  arm64        DHCPv4 and DHCPv6 dual-stack client (binaries and exit hooks)
+ii  dhcpcd-base                              1:10.1.0-11+deb13u5                  arm64        DHCPv4 and DHCPv6 dual-stack client (binaries and exit hooks)
 ii  dialog                                   1.3-20250116-1                       arm64        Displays user-friendly dialog boxes from shell scripts
 ii  diffutils                                1:3.10-4                             arm64        File comparison utilities
 ii  dmidecode                                3.6-2                                arm64        SMBIOS/DMI table decoder
@@ -77,7 +77,7 @@ ii  kmod                                     34.2-2                             
 ii  less                                     668-1                                arm64        pager program similar to more
 ii  libacl1:arm64                            2.3.2-2+b1                           arm64        access control list - shared library
 ii  libapparmor1:arm64                       4.1.0-1                              arm64        changehat AppArmor library
-ii  libapt-pkg7.0:arm64                      3.0.3                                arm64        package management runtime library
+ii  libapt-pkg7.0:arm64                      3.0.4                                arm64        package management runtime library
 ii  libasan8:arm64                           14.2.0-19                            arm64        AddressSanitizer -- a fast memory error detector
 ii  libatomic1:arm64                         14.2.0-19                            arm64        support library providing __atomic built-in functions
 ii  libattr1:arm64                           1:2.5.2-3                            arm64        extended attribute handling - shared library
@@ -94,11 +94,11 @@ ii  libbpf1:arm64                            1:1.5.0-3                          
 ii  libbrotli1:arm64                         1.1.0-2+deb13u1                      arm64        library implementing brotli encoder and decoder (shared libraries)
 ii  libbsd0:arm64                            0.12.2-2                             arm64        utility functions from BSD systems - shared library
 ii  libbz2-1.0:arm64                         1.0.8-6                              arm64        high-quality block-sorting file compressor library - runtime
-ii  libc-bin                                 2.41-12+deb13u4                      arm64        GNU C Library: Binaries
-ii  libc-dev-bin                             2.41-12+deb13u4                      arm64        GNU C Library: Development binaries
-ii  libc-l10n                                2.41-12+deb13u4                      all          GNU C Library: localization files
-ii  libc6:arm64                              2.41-12+deb13u4                      arm64        GNU C Library: Shared libraries
-ii  libc6-dev:arm64                          2.41-12+deb13u4                      arm64        GNU C Library: Development Libraries and Header Files
+ii  libc-bin                                 2.41-12+deb13u5                      arm64        GNU C Library: Binaries
+ii  libc-dev-bin                             2.41-12+deb13u5                      arm64        GNU C Library: Development binaries
+ii  libc-l10n                                2.41-12+deb13u5                      all          GNU C Library: localization files
+ii  libc6:arm64                              2.41-12+deb13u5                      arm64        GNU C Library: Shared libraries
+ii  libc6-dev:arm64                          2.41-12+deb13u5                      arm64        GNU C Library: Development Libraries and Header Files
 ii  libcap-ng0:arm64                         0.8.5-4+b1                           arm64        alternate POSIX capabilities library
 ii  libcap2:arm64                            1:2.75-10+deb13u1+b3                 arm64        POSIX 1003.1e capabilities (library)
 ii  libcap2-bin                              1:2.75-10+deb13u1+b3                 arm64        POSIX 1003.1e capabilities (utilities)
@@ -136,7 +136,7 @@ ii  libgmp10:arm64                           2:6.3.0+dfsg-3                     
 ii  libgnutls30t64:arm64                     3.8.9-3+deb13u4                      arm64        GNU TLS library - main runtime library
 ii  libgomp1:arm64                           14.2.0-19                            arm64        GCC OpenMP (GOMP) support library
 ii  libgprofng0:arm64                        2.44-3                               arm64        GNU Next Generation profiler (runtime library)
-ii  libgssapi-krb5-2:arm64                   1.21.3-5+deb13u1                     arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
+ii  libgssapi-krb5-2:arm64                   1.21.3-5+deb13u2                     arm64        MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
 ii  libhd21t64:arm64                         21.82-1.1+b2                         arm64        Hardware identification system library
 ii  libhogweed6t64:arm64                     3.10.1-1                             arm64        low level cryptographic library (public-key cryptos)
 ii  libhwasan0:arm64                         14.2.0-19                            arm64        AddressSanitizer -- a fast memory error detector
@@ -149,11 +149,11 @@ ii  libjansson4:arm64                        2.14-2+b3                          
 ii  libjs-jquery                             3.6.1+dfsg+~3.5.14-1                 all          JavaScript library for dynamic web applications
 ii  libjs-sphinxdoc                          8.1.3-5                              all          JavaScript support for Sphinx documentation
 ii  libjs-underscore                         1.13.4~dfsg+~1.11.4-3                all          JavaScript's functional programming helper library
-ii  libk5crypto3:arm64                       1.21.3-5+deb13u1                     arm64        MIT Kerberos runtime libraries - Crypto Library
+ii  libk5crypto3:arm64                       1.21.3-5+deb13u2                     arm64        MIT Kerberos runtime libraries - Crypto Library
 ii  libkeyutils1:arm64                       1.6.3-6                              arm64        Linux Key Management Utilities (library)
 ii  libkmod2:arm64                           34.2-2                               arm64        libkmod shared library
-ii  libkrb5-3:arm64                          1.21.3-5+deb13u1                     arm64        MIT Kerberos runtime libraries
-ii  libkrb5support0:arm64                    1.21.3-5+deb13u1                     arm64        MIT Kerberos runtime libraries - Support library
+ii  libkrb5-3:arm64                          1.21.3-5+deb13u2                     arm64        MIT Kerberos runtime libraries
+ii  libkrb5support0:arm64                    1.21.3-5+deb13u2                     arm64        MIT Kerberos runtime libraries - Support library
 ii  liblapack3:arm64                         3.12.1-6                             arm64        Library of linear algebra routines 3 - shared version
 ii  liblastlog2-2:arm64                      2.41.5-0+deb13u1                     arm64        lastlog2 database shared library
 ii  libldap2:arm64                           2.6.10+dfsg-1                        arm64        OpenLDAP libraries
@@ -176,7 +176,7 @@ ii  libnettle8t64:arm64                      3.10.1-1                           
 ii  libnewt0.52:arm64                        0.52.25-1                            arm64        Not Erik's Windowing Toolkit - text mode windowing with slang
 ii  libnftables1:arm64                       1.1.3-1                              arm64        Netfilter nftables high level userspace API library
 ii  libnftnl11:arm64                         1.2.9-1                              arm64        Netfilter nftables userspace API library
-ii  libnghttp2-14:arm64                      1.64.0-1.1+deb13u1                   arm64        library implementing HTTP/2 protocol (shared library)
+ii  libnghttp2-14:arm64                      1.64.0-1.1+deb13u2                   arm64        library implementing HTTP/2 protocol (shared library)
 ii  libnghttp3-9:arm64                       1.8.0-1                              arm64        HTTP/3 library with QUIC and QPACK (library)
 ii  libngtcp2-16:arm64                       1.11.0-1+deb13u1                     arm64        implementation of QUIC protocol (library)
 ii  libngtcp2-crypto-gnutls8:arm64           1.11.0-1+deb13u1                     arm64        implementation of QUIC protocol (library)
@@ -204,7 +204,7 @@ ii  libpython3.13-stdlib:arm64               3.13.5-2+deb13u5                   
 ii  libreadline8t64:arm64                    8.2-6                                arm64        GNU readline and history libraries, run-time libraries
 ii  librtmp1:arm64                           2.4+20151223.gitfa8646d.1-2+b5       arm64        toolkit for RTMP streams (shared library)
 ii  libruby:arm64                            1:3.3+b1                             arm64        Libraries necessary to run Ruby
-ii  libruby3.3:arm64                         3.3.8-2                              arm64        Libraries necessary to run Ruby 3.3
+ii  libruby3.3:arm64                         3.3.14-0+deb13u1                     arm64        Libraries necessary to run Ruby 3.3
 ii  libsasl2-2:arm64                         2.1.28+dfsg1-9                       arm64        Cyrus SASL - authentication abstraction library
 ii  libsasl2-modules-db:arm64                2.1.28+dfsg1-9                       arm64        Cyrus SASL - pluggable authentication modules (DB)
 ii  libseccomp2:arm64                        2.6.0-2                              arm64        high level interface to Linux seccomp filter
@@ -218,8 +218,8 @@ ii  libsmartcols1:arm64                      2.41.5-0+deb13u1                   
 ii  libsqlite3-0:arm64                       3.46.1-7+deb13u2                     arm64        SQLite 3 shared library
 ii  libss2:arm64                             1.47.2-3+b12                         arm64        command-line interface parsing library
 ii  libssh2-1t64:arm64                       1.11.1-1+deb13u2                     arm64        SSH2 client-side library
-ii  libssl-dev:arm64                         3.5.7-1~deb13u3                      arm64        Secure Sockets Layer toolkit - development files
-ii  libssl3t64:arm64                         3.5.7-1~deb13u3                      arm64        Secure Sockets Layer toolkit - shared libraries
+ii  libssl-dev:arm64                         3.5.9-1~deb13u1                      arm64        Secure Sockets Layer toolkit - development files
+ii  libssl3t64:arm64                         3.5.9-1~deb13u1                      arm64        Secure Sockets Layer toolkit - shared libraries
 ii  libstdc++-14-dev:arm64                   14.2.0-19                            arm64        GNU Standard C++ Library v3 (development files)
 ii  libstdc++6:arm64                         14.2.0-19                            arm64        GNU Standard C++ Library v3
 ii  libsystemd-shared:arm64                  257.13-1~deb13u1                     arm64        systemd shared private library
@@ -246,13 +246,13 @@ ii  libwtmpdb0:arm64                         0.73.0-3+deb13u1                   
 ii  libxtables12:arm64                       1.8.11-2                             arm64        netfilter xtables library
 ii  libxxhash0:arm64                         0.8.3-2                              arm64        shared library for xxhash
 ii  libyaml-0-2:arm64                        0.2.5-2                              arm64        Fast YAML 1.1 parser and emitter library
-ii  libzstd1:arm64                           1.5.7+dfsg-1                         arm64        fast lossless compression algorithm
-ii  linux-image-6.12.114-zynqmp-fpga-generic 6.12.114-zynqmp-fpga-1               arm64        Linux kernel, version 6.12.114-zynqmp-fpga-generic
-ii  linux-libc-dev                           6.12.115-2                           all          Linux support headers for userspace development
+ii  libzstd1:arm64                           1.5.7+dfsg-1+deb13u1                 arm64        fast lossless compression algorithm
+ii  linux-image-6.12.120-zynqmp-fpga-generic 6.12.120-zynqmp-fpga-1               arm64        Linux kernel, version 6.12.120-zynqmp-fpga-generic
+ii  linux-libc-dev                           6.12.118-1                           all          Linux support headers for userspace development
 ii  linux-sysctl-defaults                    4.12.1                               all          default sysctl configuration for Linux
-ii  locales                                  2.41-12+deb13u4                      all          GNU C Library: National Language (locale) data [support]
+ii  locales                                  2.41-12+deb13u5                      all          GNU C Library: National Language (locale) data [support]
 ii  login                                    1:4.16.0-2+really2.41.5-0+deb13u1    arm64        system login tools
-ii  login.defs                               1:4.17.4-2                           all          system user management configuration
+ii  login.defs                               1:4.17.4-2+deb13u1                   all          system user management configuration
 ii  logrotate                                3.22.0-1+b2                          arm64        Log rotation utility
 ii  logsave                                  1.47.2-3+b12                         arm64        save the output of a command in a log file
 ii  m4                                       1.4.19-8                             arm64        macro processing language
@@ -269,10 +269,10 @@ ii  nftables                                 1.1.3-1                            
 ii  openssh-client                           1:10.0p1-7+deb13u4                   arm64        secure shell (SSH) client, for secure access to remote machines
 ii  openssh-server                           1:10.0p1-7+deb13u4                   arm64        secure shell (SSH) server, for secure access from remote machines
 ii  openssh-sftp-server                      1:10.0p1-7+deb13u4                   arm64        secure shell (SSH) sftp server module, for SFTP access from remote machines
-ii  openssl                                  3.5.7-1~deb13u3                      arm64        Secure Sockets Layer toolkit - cryptographic utility
-ii  openssl-provider-legacy                  3.5.7-1~deb13u3                      arm64        Secure Sockets Layer toolkit - cryptographic utility
-ii  passwd                                   1:4.17.4-2                           arm64        change and administer password and group data
-ii  patch                                    2.8-2                                arm64        Apply a diff file to an original
+ii  openssl                                  3.5.9-1~deb13u1                      arm64        Secure Sockets Layer toolkit - cryptographic utility
+ii  openssl-provider-legacy                  3.5.9-1~deb13u1                      arm64        Secure Sockets Layer toolkit - cryptographic utility
+ii  passwd                                   1:4.17.4-2+deb13u1                   arm64        change and administer password and group data
+ii  patch                                    2.8-2+deb13u1                        arm64        Apply a diff file to an original
 ii  perl                                     5.40.1-6+deb13u1                     arm64        Larry Wall's Practical Extraction and Report Language
 ii  perl-base                                5.40.1-6+deb13u1                     arm64        minimal Perl system
 ii  perl-modules-5.40                        5.40.1-6+deb13u1                     all          Core Perl modules
@@ -316,7 +316,7 @@ ii  ruby-rubygems                            3.6.7-2                            
 ii  ruby-serialport                          1.3.2-2                              arm64        Library for using RS-232 serial ports from Ruby programs
 ii  ruby-webrick                             1.9.1-1                              all          HTTP server toolkit in Ruby
 ii  ruby-xmlrpc                              0.3.3-2                              all          XMLRPC library for Ruby
-ii  ruby3.3                                  3.3.8-2                              arm64        Interpreter of object-oriented scripting language Ruby
+ii  ruby3.3                                  3.3.14-0+deb13u1                     arm64        Interpreter of object-oriented scripting language Ruby
 ii  rubygems-integration                     1.19                                 all          integration of Debian Ruby packages with Rubygems
 ii  runit-helper                             2.16.4                               all          dh-runit implementation detail
 ii  samba                                    2:4.22.11+dfsg-0+deb13u1             arm64        SMB/CIFS file, print, and login server for Unix
@@ -328,7 +328,7 @@ ii  sensible-utils                           0.0.25                             
 ii  socat                                    1.8.0.3-1+deb13u1                    arm64        multipurpose relay for bidirectional data transfer
 ii  sqv                                      1.3.0-3+b2                           arm64        OpenPGP signature verification program from Sequoia
 ii  ssh                                      1:10.0p1-7+deb13u4                   all          secure shell client and server (metapackage)
-ii  sudo                                     1.9.16p2-3+deb13u2                   arm64        Provide limited super user privileges to specific users
+ii  sudo                                     1.9.16p2-3+deb13u5                   arm64        Provide limited super user privileges to specific users
 ii  systemd                                  257.13-1~deb13u1                     arm64        system and service manager
 ii  systemd-sysv                             257.13-1~deb13u1                     arm64        system and service manager - SysV compatibility symlinks
 ii  sysvinit-utils                           3.14-4                               arm64        System-V-like utilities
@@ -339,14 +339,14 @@ ii  u-boot-tools                             2025.01-3+deb13u1                  
 ii  ucf                                      3.0052                               all          Update Configuration File(s): preserve user changes to config files
 ii  udev                                     257.13-1~deb13u1                     arm64        /dev/ and hotplug management daemon
 ii  util-linux                               2.41.5-0+deb13u1                     arm64        miscellaneous system utilities
-ii  vim-common                               2:9.1.1230-2+deb13u1                 all          Vi IMproved - Common files
-ii  vim-tiny                                 2:9.1.1230-2+deb13u1                 arm64        Vi IMproved - enhanced vi editor - compact version
+ii  vim-common                               2:9.1.1230-2+deb13u2                 all          Vi IMproved - Common files
+ii  vim-tiny                                 2:9.1.1230-2+deb13u2                 arm64        Vi IMproved - enhanced vi editor - compact version
 ii  wget                                     1.25.0-2                             arm64        retrieves files from the web
 ii  whiptail                                 0.52.25-1                            arm64        Displays user-friendly dialog boxes from shell scripts
 ii  wireless-tools                           30~pre9-18+b1                        arm64        Tools for manipulating Linux Wireless Extensions
 ii  wpasupplicant                            2:2.10-24                            arm64        client support for WPA and WPA2 (IEEE 802.11i)
 ii  xz-utils                                 5.8.1-1+deb13u2                      arm64        XZ-format compression utilities
-ii  zlib1g:arm64                             1:1.3.dfsg+really1.3.1-1+b1          arm64        compression library - runtime
-ii  zlib1g-dev:arm64                         1:1.3.dfsg+really1.3.1-1+b1          arm64        compression library - development
-ii  zsh                                      5.9-8+b24                            arm64        shell with lots of features
+ii  zlib1g:arm64                             1:1.3.dfsg+really1.3.1-1+deb13u1     arm64        compression library - runtime
+ii  zlib1g-dev:arm64                         1:1.3.dfsg+really1.3.1-1+deb13u1     arm64        compression library - development
+ii  zsh                                      5.9-8+b25                            arm64        shell with lots of features
 ii  zsh-common                               5.9-8                                all          architecture independent files for Zsh
