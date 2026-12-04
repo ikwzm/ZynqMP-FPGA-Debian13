@@ -20,28 +20,30 @@ root@debian-fpga:~#
 
 #### Install Linux Image Package
 
-Since linux-image-6.12.114-zynqmp-fpga-generic_6.12.114-zynqmp-fpga-1_arm64.deb is already pre-installed in debian11-rootfs.tgz, this The process can be omitted.
+Since linux-image-6.12.120-zynqmp-fpga-generic_6.12.120-zynqmp-fpga-1_arm64.deb is already pre-installed in debian11-rootfs.tgz, this The process can be omitted.
 
 ```console
 root@debian-fpga:~# cd /home/fpga/debian
-root@debian-fpga:/home/fpga/debian# dpkg -i linux-image-6.12.114-zynqmp-fpga-generic_6.12.114-zynqmp-fpga-1_arm64.deb
-(Reading database ... 31166 files and directories currently installed.)
-Preparing to unpack linux-image-6.12.114-zynqmp-fpga-generic_6.12.114-zynqmp-fpga-1_arm64.deb ...
-Unpacking linux-image-6.12.114-zynqmp-fpga-generic (6.12.114-zynqmp-fpga-1) over (6.12.114-zynqmp-fpga-1) ...
-Setting up linux-image-6.12.114-zynqmp-fpga-generic (6.12.114-zynqmp-fpga-1) ...
+root@debian-fpga:/home/fpga/debian# dpkg -i linux-image-6.12.120-zynqmp-fpga-generic_6.12.120-zynqmp-fpga-1_arm64.deb
+Selecting previously unselected package linux-image-6.12.120-zynqmp-fpga-generic.
+(Reading database ... 356284 files and directories currently installed.)
+Preparing to unpack linux-image-6.12.120-zynqmp-fpga-generic_6.12.120-zynqmp-fpga-1_arm64.deb ...
+Unpacking linux-image-6.12.120-zynqmp-fpga-generic (6.12.120-zynqmp-fpga-1) ...
+Setting up linux-image-6.12.120-zynqmp-fpga-generic (6.12.120-zynqmp-fpga-1) ...
 ```
+
 
 #### Install Linux Headers Package
 
 ```console
 root@debian-fpga:~# cd /home/fpga/debian
-root@debian-fpga:/home/fpga/debian# dpkg -i linux-headers-6.12.114-zynqmp-fpga-generic_6.12.114-zynqmp-fpga-1_arm64.deb
-Selecting previously unselected package linux-headers-6.12.114-zynqmp-fpga-generic.
-(Reading database ... 31166 files and directories currently installed.)
-Preparing to unpack linux-headers-6.12.114-zynqmp-fpga-generic_6.12.114-zynqmp-fpga-1_arm64.deb ...
-Unpacking linux-headers-6.12.114-zynqmp-fpga-generic (6.12.114-zynqmp-fpga-1) ...
-Setting up linux-headers-6.12.114-zynqmp-fpga-generic (6.12.114-zynqmp-fpga-1) ...
-make: Entering directory '/usr/src/linux-headers-6.12.114-zynqmp-fpga-generic'
+root@debian-fpga:/home/fpga/debian# dpkg -i linux-headers-6.12.120-zynqmp-fpga-generic_6.12.120-zynqmp-fpga-1_arm64.deb 
+Selecting previously unselected package linux-headers-6.12.120-zynqmp-fpga-generic.
+(Reading database ... 357372 files and directories currently installed.)
+Preparing to unpack linux-headers-6.12.120-zynqmp-fpga-generic_6.12.120-zynqmp-fpga-1_arm64.deb ...
+Unpacking linux-headers-6.12.120-zynqmp-fpga-generic (6.12.120-zynqmp-fpga-1) ...
+Setting up linux-headers-6.12.120-zynqmp-fpga-generic (6.12.120-zynqmp-fpga-1) ...
+make: Entering directory '/usr/src/linux-headers-6.12.120-zynqmp-fpga-generic'
   HOSTCC  scripts/basic/fixdep
   HOSTCC  scripts/dtc/dtc.o
   HOSTCC  scripts/dtc/flattree.o
@@ -80,30 +82,31 @@ make: Entering directory '/usr/src/linux-headers-6.12.114-zynqmp-fpga-generic'
   HOSTCC  scripts/mod/sumversion.o
   HOSTCC  scripts/mod/symsearch.o
   HOSTLD  scripts/mod/modpost
-make: Leaving directory '/usr/src/linux-headers-6.12.114-zynqmp-fpga-generic'
+make: Leaving directory '/usr/src/linux-headers-6.12.120-zynqmp-fpga-generic'
 ```
+
 
 #### Install fclkcfg Device Driver and Services Package
 
 ```console
 root@debian-fpga:~# cd /home/fpga/debian
-root@debian-fpga:/home/fpga/debian# dpkg -i fclkcfg-6.12.114-zynqmp-fpga-generic_1.9.1-1_arm64.deb
-Selecting previously unselected package fclkcfg-6.12.114-zynqmp-fpga-generic.
-(Reading database ... 49872 files and directories currently installed.)
-Preparing to unpack fclkcfg-6.12.114-zynqmp-fpga-generic_1.9.1-1_arm64.deb ...
-Unpacking fclkcfg-6.12.114-zynqmp-fpga-generic (1.9.1-1) ...
-Setting up fclkcfg-6.12.114-zynqmp-fpga-generic (1.9.1-1) ...
+root@debian-fpga:/home/fpga/debian# dpkg -i fclkcfg-6.12.120-zynqmp-fpga-generic_1.9.1-1_arm64.deb
+Selecting previously unselected package fclkcfg-6.12.120-zynqmp-fpga-generic.
+(Reading database ... 376093 files and directories currently installed.)
+Preparing to unpack fclkcfg-6.12.120-zynqmp-fpga-generic_1.9.1-1_arm64.deb ...
+Unpacking fclkcfg-6.12.120-zynqmp-fpga-generic (1.9.1-1) ...
+Setting up fclkcfg-6.12.120-zynqmp-fpga-generic (1.9.1-1) ...
 ```
 
 #### Install u-dma-buf Device Driver and Services Package
 
 ```console
 root@debian-fpga:~# cd /home/fpga/debian
-root@debian-fpga:/home/fpga/debian# dpkg -i u-dma-buf-6.12.114-zynqmp-fpga-generic_5.6.2-0_arm64.deb
-Selecting previously unselected package u-dma-buf-6.12.114-zynqmp-fpga-generic.
-(Reading database ... 49878 files and directories currently installed.)
-Preparing to unpack u-dma-buf-6.12.114-zynqmp-fpga-generic_5.6.2-0_arm64.deb ...
-Unpacking u-dma-buf-6.12.114-zynqmp-fpga-generic (5.6.2-0) ...
-Setting up u-dma-buf-6.12.114-zynqmp-fpga-generic (5.6.2-0) ...
+root@debian-fpga:/home/fpga/debian# dpkg -i u-dma-buf-6.12.120-zynqmp-fpga-generic_5.9.0-0_arm64.deb 
+Selecting previously unselected package u-dma-buf-6.12.120-zynqmp-fpga-generic.
+(Reading database ... 376099 files and directories currently installed.)
+Preparing to unpack u-dma-buf-6.12.120-zynqmp-fpga-generic_5.9.0-0_arm64.deb ...
+Unpacking u-dma-buf-6.12.120-zynqmp-fpga-generic (5.9.0-0) ...
+Setting up u-dma-buf-6.12.120-zynqmp-fpga-generic (5.9.0-0) ...
 ```
 

@@ -27,8 +27,8 @@ This Repository provides a Linux Boot Image(U-boot, Kernel, Debian 13 RootFS) fo
   + PMU Firmware(Platform Management Unit Firmware)
   + BL31(ARM Trusted Firmware Boot Loader stage 3-1)
   + U-Boot xilinx-v2019.2 (customized)
-* [Linux Kernel Version 6.12.114-zynqmp-fpga-generic](https://github.com/ikwzm/ZynqMP-FPGA-Linux-Kernel-6.12/tree/6.12.114-zynqmp-fpga-generic-1)
-  + [linux-stable 6.12.114](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git//tag/?h=v6.12.114)
+* [Linux Kernel Version 6.12.120-zynqmp-fpga-generic](https://github.com/ikwzm/ZynqMP-FPGA-Linux-Kernel-6.12/tree/6.12.120-zynqmp-fpga-generic-1)
+  + [linux-stable 6.12.120](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git//tag/?h=v6.12.120)
   + Patched equivalent to linux-xlnx v2025.1
   + Enable Device Tree Overlay with Configuration File System
   + Enable FPGA Manager
@@ -54,6 +54,7 @@ For Linux Kernel and Debian11 RootFS, please refer to the respective release tag
 
 | Release  | Released  | Debian Version | Linux Kernel Version           | Release Tag |
 |:---------|:----------|:---------------|:-------------------------------|:------------|
+| v8.0.0   | 2026-12-4 | Debian 13.8    | 6.12.120-zynqmp-fpga-generic-1 | [v8.0.0](https://github.com/ikwzm/ZynqMP-FPGA-Debian13/tree/v8.0.0)
 | v7.0.0   | 2026-11-4 | Debian 13.7    | 6.12.114-zynqmp-fpga-generic-1 | [v7.0.0](https://github.com/ikwzm/ZynqMP-FPGA-Debian13/tree/v7.0.0)
 | v6.0.0   | 2026-8-6  | Debian 13.6    | 6.12.100-zynqmp-fpga-generic-1 | [v6.0.0](https://github.com/ikwzm/ZynqMP-FPGA-Debian13/tree/v6.0.0)
 | v3.1.0   | 2026-2-14 | Debian 13.3    | 6.12.60-zynqmp-fpga-generic-2  | [v3.1.0](https://github.com/ikwzm/ZynqMP-FPGA-Debian13/tree/v3.1.0)
@@ -75,7 +76,7 @@ Build
 
 * [Build Boot Loader for Ultra96](doc/build/boot-ultra96.md)
 * [Build Boot Loader for Ultra96-V2](doc/build/boot-ultra96v2.md)
-* [Build Linux Kernel](doc/build/linux-kernel-6.12.114-zynqmp-fpga-generic.md)
+* [Build Linux Kernel](doc/build/linux-kernel-6.12.120-zynqmp-fpga-generic.md)
 * [Build Debian13 RootFS](doc/build/debian13-rootfs.md)
 
 
